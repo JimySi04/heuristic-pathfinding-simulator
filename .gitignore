@@ -1,0 +1,21 @@
+# Entorno virtual y caché de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caché de pruebas y herramientas
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Archivos de trabajo locales (no incluir en entrega ni en GitHub)
+.scratch/
+*.zip
+*.rar
+PROYECTO ROBOT SMART AI.txt
+.DS_Store
+Thumbs.db
